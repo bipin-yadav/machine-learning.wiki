@@ -19,3 +19,5 @@ Supervised learning and Unsupervised learning.
 Given data about the size of houses on the real estate market, try to predict their price. Price as a function of size is a continuous output, so this is a regression problem.
 
 **classification** as a subset of supervised learning problems where the output is discrete.
+We could turn this example into a classification problem by instead making our output about whether the house "sells for more or less than the asking price." Here we are classifying the houses based on price into two discrete categories.
+
