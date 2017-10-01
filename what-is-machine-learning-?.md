@@ -1,3 +1,17 @@
+A computer program is said to learn from experience E with respect to some class of tasks T and performance measure P, if its performance at tasks in T, as measured by P, improves with experience E.
+
+E.g: playing tic tac.
+
+E = the experience of playing many games of tic tac
+
+T = the task of playing tic tac.
+
+P = the probability that the program will win the next game.
+
+Any machine learning problem can be assigned to one of two broad classifications:
+
+Supervised learning and Unsupervised learning.
+
 ### Supervised Learning
 **supervised** learning as problems where the desired output is provided for examples in the training set.
 
