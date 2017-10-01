@@ -16,5 +16,6 @@ Supervised learning and Unsupervised learning.
 **supervised** learning as problems where the desired output is provided for examples in the training set.
 
 **regression** as a subset of supervised learning problems where the output is continuous.
+Given data about the size of houses on the real estate market, try to predict their price. Price as a function of size is a continuous output, so this is a regression problem.
 
 **classification** as a subset of supervised learning problems where the output is discrete.
